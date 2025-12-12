@@ -1,0 +1,87 @@
+// Données de test pour les produits
+export const products = [
+  {
+    id: 1,
+    name: "Smart Watch Series 5",
+    price: 99.99,
+    originalPrice: 149.99,
+    discount: 33,
+    rating: 4.5,
+    reviewCount: 128,
+    category: "Electronics",
+    description: "Montre connectée avec écran AMOLED, suivi santé et notifications.",
+    stock: 25,
+    isNew: true,
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+  },
+  {
+    id: 2,
+    name: "Wireless Headphones Pro",
+    price: 129.99,
+    originalPrice: 199.99,
+    discount: 35,
+    rating: 4.7,
+    reviewCount: 256,
+    category: "Electronics",
+    description: "Casque audio sans fil avec réduction de bruit active.",
+    stock: 42,
+    isNew: false,
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w-400"
+  },
+  {
+    id: 3,
+    name: "GPS Drone 4K",
+    price: 299.99,
+    originalPrice: 449.99,
+    discount: 33,
+    rating: 4.3,
+    reviewCount: 89,
+    category: "Electronics",
+    description: "Drone avec caméra 4K, GPS et retour automatique.",
+    stock: 12,
+    isNew: true,
+    image: "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=400"
+  },
+  {
+    id: 4,
+    name: "Laptop Ultrabook",
+    price: 899.99,
+    originalPrice: 1199.99,
+    discount: 25,
+    rating: 4.8,
+    reviewCount: 312,
+    category: "Electronics",
+    description: "Ordinateur portable léger avec processeur i7 et SSD 512GB.",
+    stock: 8,
+    isNew: false,
+    image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+  },
+  {
+    id: 5,
+    name: "Smartphone Android",
+    price: 499.99,
+    originalPrice: 699.99,
+    discount: 29,
+    rating: 4.4,
+    reviewCount: 567,
+    category: "Electronics",
+    description: "Smartphone avec triple caméra et batterie longue durée.",
+    stock: 56,
+    isNew: true,
+    image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"
+  },
+  {
+    id: 6,
+    name: "Tablette Graphique",
+    price: 249.99,
+    originalPrice: 349.99,
+    discount: 29,
+    rating: 4.6,
+    reviewCount: 78,
+    category: "Electronics",
+    description: "Tablette graphique pour dessin et design numérique.",
+    stock: 31,
+    isNew: false,
+    image: "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=400"
+  }
+];

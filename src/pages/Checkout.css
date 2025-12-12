@@ -1,0 +1,24 @@
+.checkout-page {
+  background: #f8fafc;
+}
+
+.checkout-main {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.checkout-main h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.checkout-main p {
+  font-size: 18px;
+  color: #6b7280;
+  margin-bottom: 30px;
+}
